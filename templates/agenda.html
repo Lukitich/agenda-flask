@@ -1,1 +1,22 @@
-ECHO est  activado.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agenda Semanal</title>
+</head>
+<body>
+    <h1>Mi Agenda Semanal</h1>
+    <table>
+        <tr>
+            <th>DÃ­a</th>
+            <th>Materia</th>
+        </tr>
+        {% for dia, materia in agenda %}
+        <tr>
+            <td>{{ dia }}</td>
+            <td>{{ materia }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
